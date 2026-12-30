@@ -1,0 +1,47 @@
+{
+  "course": "BSCS11804 - Advanced Cloud Programming (PR)",
+  "service_model_selected": "PaaS (Render Free Tier)",
+  "comparison": [
+    {
+      "feature": "Service Type",
+      "s3": "Object Storage Service",
+      "dynamodb": "NoSQL Key-Value / Document DB"
+    },
+    {
+      "feature": "Data Format",
+      "s3": "Unstructured (Images, PDFs, Backups)",
+      "dynamodb": "Structured / Semi-structured (JSON)"
+    },
+    {
+      "feature": "Storage Unit",
+      "s3": "Buckets & Objects",
+      "dynamodb": "Tables, Items & Attributes"
+    },
+    {
+      "feature": "Access Pattern",
+      "s3": "Object Key / HTTPS URL",
+      "dynamodb": "Primary Key / Secondary Index Query"
+    },
+    {
+      "feature": "Best Use Case",
+      "s3": "Student photos, certificates, static assets",
+      "dynamodb": "REST API profiles, enrollments, live state"
+    }
+  ],
+  "students": [
+    {
+      "id": "S101",
+      "roll": "SR23BSIT180",
+      "course": "BSCS11804",
+      "module": "Microservices & REST APIs",
+      "status": "Active"
+    },
+    {
+      "id": "S102",
+      "roll": "SR23BSIT181",
+      "course": "BSCS11804",
+      "module": "AWS S3 vs DynamoDB",
+      "status": "Active"
+    }
+  ]
+}
